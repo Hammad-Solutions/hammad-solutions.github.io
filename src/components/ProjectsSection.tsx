@@ -10,9 +10,18 @@ import { toast } from 'sonner'
 export function ProjectsSection() {
   const projects = [
     {
+      title: 'Autonomous AI-Agent & Developer Interface',
+      description: 'A premium next-generation developer portfolio featuring an integrated NLP RAG AI Chatbot, dual-mode Visual UI and interactive Hacker Terminal, dynamic volumetric 3D Skills Globe, and seamless physics-based animations.',
+      image: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1080&auto=format&fit=crop',
+      technologies: ['Next.js', 'AI (RAG)', 'Three.js', 'GSAP'],
+      github: 'https://github.com/Hammad-Solutions/Portfolio',
+      live: 'https://hammadsolutions.vercel.app',
+      featured: true
+    },
+    {
       title: 'Student Management System',
-      description: 'A comprehensive C++ application with file handling for managing student records. Features include admin login, teacher and student modules, fee management, and secure data storage. Perfect for first-sem easier students.',
-      image: 'https://images.unsplash.com/photo-1762329352849-f4d0c9e7696a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzdHVkZW50JTIwbWFuYWdlbWVudCUyMHN5c3RlbSUyMHNvZnR3YXJlfGVufDF8fHx8MTc3MjIwMzkxOXww&ixlib=rb-4.1.0&q=80&w=1080',
+      description: 'A comprehensive C++ application with file handling for managing student records. Features include admin login, teacher and student modules, fee management, and secure data storage.',
+      image: 'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=1080&auto=format&fit=crop',
       technologies: ['C++', 'File Handling', 'OOP', 'Data Structures'],
       github: 'https://github.com/Hammad-Solutions/Student-Management-System-Cpp-File-Handling',
       live: '#',
@@ -20,17 +29,17 @@ export function ProjectsSection() {
     },
     {
       title: 'Bank Management System',
-      description: 'A complete Bank Management System in C++ using File Handling. Includes account creation, deposit, withdrawal, balance inquiry, and fund transfer between accounts. Perfect for C++ beginners students.',
-      image: 'https://images.unsplash.com/photo-1571715268998-d6e79bed5fc9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxiYW5raW5nJTIwZmluYW5jZSUyMHRlY2hub2xvZ3l8ZW58MXx8fHwxNzcyMTEyMDUwfDA&ixlib=rb-4.1.0&q=80&w=1080',
+      description: 'A complete Bank Management System in C++ using File Handling. Includes account creation, deposit, withdrawal, balance inquiry, and fund transfer between accounts.',
+      image: 'https://images.unsplash.com/photo-1621416894569-0f39ed31d247?q=80&w=1080&auto=format&fit=crop',
       technologies: ['C++', 'File Handling', 'Data Management', 'OOP'],
       github: 'https://github.com/Hammad-Solutions/Bank-Management-System-Cpp-File-Handling',
       live: '#',
-      featured: true
+      featured: false
     },
     {
       title: 'Hotel Management System',
       description: 'A Hotel Management System in C++ using OOP & file handling concepts. Perfect for learning concepts of Object-Oriented Programming. Features room booking, billing system, and secure data storage.',
-      image: 'https://images.unsplash.com/photo-1558959357-685f9c7ace7b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxob3RlbCUyMG1hbmFnZW1lbnQlMjByZWNlcHRpb258ZW58MXx8fHwxNzcyMDk5MTczfDA&ixlib=rb-4.1.0&q=80&w=1080',
+      image: 'https://images.unsplash.com/photo-1558959357-685f9c7ace7b?q=80&w=1080&auto=format&fit=crop',
       technologies: ['C++', 'OOP', 'File Handling', 'System Design'],
       github: 'https://github.com/Hammad-Solutions/Hotel-Management-System-CPP',
       live: '#',
@@ -39,7 +48,7 @@ export function ProjectsSection() {
     {
       title: 'WeatherApp with API Integration',
       description: 'A real-time weather application featuring location-based forecasts, interactive weather data visualization, and seamless API integration for accurate weather information.',
-      image: 'https://images.unsplash.com/photo-1759488820765-5cf0755965ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx3ZWF0aGVyJTIwYXBwJTIwbW9iaWxlJTIwaW50ZXJmYWNlfGVufDF8fHx8MTc3MjIwMzkyMHww&ixlib=rb-4.1.0&q=80&w=1080',
+      image: 'https://images.unsplash.com/photo-1759488820765-5cf0755965ea?q=80&w=1080&auto=format&fit=crop',
       technologies: ['React.js', 'API Integration', 'JavaScript', 'CSS'],
       github: 'https://github.com/Hammad-Solutions',
       live: '#',
@@ -48,18 +57,18 @@ export function ProjectsSection() {
     {
       title: 'IoT-based Smart Helmet',
       description: 'An innovative IoT-based Smart Helmet designed for worker safety. Features include real-time monitoring, accident detection, and emergency alert system for enhanced workplace security.',
-      image: 'https://images.unsplash.com/photo-1627636784051-6f3aa82b4801?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzbWFydCUyMGhlbG1ldCUyMGlvdCUyMHRlY2hub2xvZ3l8ZW58MXx8fHwxNzcyMjAzOTIwfDA&ixlib=rb-4.1.0&q=80&w=1080',
+      image: 'https://images.unsplash.com/photo-1627636784051-6f3aa82b4801?q=80&w=1080&auto=format&fit=crop',
       technologies: ['IoT', 'Hardware', 'Sensors', 'Safety Systems'],
       github: 'https://github.com/Hammad-Solutions',
       live: '#',
       featured: false
     },
     {
-      title: 'Portfolio Website',
+      title: 'Previous Simple Portfolio',
       description: 'A modern, responsive portfolio website with smooth animations, dark theme, and optimized performance. Showcasing projects and skills with an elegant user interface.',
-      image: 'https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=600&h=400&fit=crop',
+      image: 'https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?q=80&w=1080&auto=format&fit=crop',
       technologies: ['React', 'Next.js', 'Tailwind CSS', 'Motion'],
-      github: 'https://github.com/Hammad-Solutions',
+      github: 'https://github.com/Hammad-Solutions/hammad-solutions.github.io',
       live: '#',
       featured: false
     }
