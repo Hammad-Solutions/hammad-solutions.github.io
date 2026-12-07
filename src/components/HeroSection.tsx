@@ -95,8 +95,9 @@ export function HeroSection() {
             transition={{ delay: 0.8 }}
             className="text-gray-400 text-lg max-w-2xl mx-auto mb-8"
           >
-            Passionate about building clean, scalable, and efficient applications using React.js, Next.js, and Node.js. 
-            Specializing in creating seamless web experiences and solving real-world problems through code.
+            I study software engineering at Air University and build web and Android apps with
+            React, Next.js, Flutter and Firebase. My projects include BloodBridge, a platform
+            for finding blood donors and blood banks in Pakistan.
           </motion.p>
           
           <motion.div
@@ -128,13 +129,14 @@ export function HeroSection() {
             
             <div className="flex items-center space-x-4">
               {[
-                { icon: Github, href: 'https://github.com/Hammad-Solutions' },
-                { icon: Linkedin, href: 'https://www.linkedin.com/in/hammad-solution/' },
-                { icon: Mail, href: 'mailto:m6784104@gmail.com' }
-              ].map(({ icon: Icon, href }, index) => (
+                { icon: Github, href: 'https://github.com/Hammad-Solutions', label: 'GitHub profile' },
+                { icon: Linkedin, href: 'https://www.linkedin.com/in/hammad-solution/', label: 'LinkedIn profile' },
+                { icon: Mail, href: 'mailto:m6784104@gmail.com', label: 'Email Muhammad Hammad' }
+              ].map(({ icon: Icon, href, label }, index) => (
                 <motion.a
                   key={index}
                   href={href}
+                  aria-label={label}
                   target="_blank"
                   rel="noopener noreferrer"
                   initial={{ opacity: 0, scale: 0 }}

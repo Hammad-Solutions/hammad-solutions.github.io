@@ -10,22 +10,32 @@ import { toast } from 'sonner'
 export function ProjectsSection() {
   const projects = [
     {
-      title: 'Autonomous AI-Agent & Developer Interface',
-      description: 'A premium next-generation developer portfolio featuring an integrated NLP RAG AI Chatbot, dual-mode Visual UI and interactive Hacker Terminal, dynamic volumetric 3D Skills Globe, and seamless physics-based animations.',
+      title: 'BloodBridge — Blood Donors and Blood Banks in Pakistan',
+      description: 'A Flutter and Firebase app for finding nearby blood donors and blood banks, posting blood requests, and coordinating accepted donations.',
+      image: '/bloodbridge-icon.png',
+      imageFit: 'contain',
+      technologies: ['Flutter', 'Dart', 'Firebase', 'Firestore'],
+      github: 'https://github.com/Hammad-Solutions/bloodbridge',
+      live: 'https://bloodbridge-pk-7f43.web.app/',
+      featured: true
+    },
+    {
+      title: 'Next.js Portfolio with an AI Project Assistant',
+      description: 'A developer portfolio with visual and terminal-style interfaces and a Groq-powered assistant that answers questions about the projects.',
       image: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1080&auto=format&fit=crop',
-      technologies: ['Next.js', 'AI (RAG)', 'Three.js', 'GSAP'],
+      technologies: ['Next.js', 'TypeScript', 'Groq'],
       github: 'https://github.com/Hammad-Solutions/Portfolio',
       live: 'https://hammadsolutions.vercel.app',
       featured: true
     },
     {
       title: 'Student Management System',
-      description: 'A comprehensive C++ application with file handling for managing student records. Features include admin login, teacher and student modules, fee management, and secure data storage.',
+      description: 'A C++ coursework project for managing student records with file handling and separate admin, teacher and student modules.',
       image: 'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=1080&auto=format&fit=crop',
       technologies: ['C++', 'File Handling', 'OOP', 'Data Structures'],
       github: 'https://github.com/Hammad-Solutions/Student-Management-System-Cpp-File-Handling',
       live: '#',
-      featured: true
+      featured: false
     },
     {
       title: 'Bank Management System',
@@ -38,7 +48,7 @@ export function ProjectsSection() {
     },
     {
       title: 'Hotel Management System',
-      description: 'A Hotel Management System in C++ using OOP & file handling concepts. Perfect for learning concepts of Object-Oriented Programming. Features room booking, billing system, and secure data storage.',
+      description: 'A C++ coursework project using object-oriented programming and file handling for room bookings, check-ins and billing.',
       image: 'https://images.unsplash.com/photo-1558959357-685f9c7ace7b?q=80&w=1080&auto=format&fit=crop',
       technologies: ['C++', 'OOP', 'File Handling', 'System Design'],
       github: 'https://github.com/Hammad-Solutions/Hotel-Management-System-CPP',
@@ -115,7 +125,8 @@ export function ProjectsSection() {
                     <ImageWithFallback
                       src={project.image}
                       alt={project.title}
-                      className="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110"
+                      loading="lazy"
+                      className={`w-full h-64 transition-transform duration-500 group-hover:scale-110 ${project.imageFit === 'contain' ? 'object-contain bg-gray-950 p-8' : 'object-cover'}`}
                     />
                     <div className="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all duration-300"></div>
                     <div className="absolute top-4 right-4 flex space-x-2">
@@ -130,19 +141,6 @@ export function ProjectsSection() {
                       >
                         <Github className="w-5 h-5" />
                       </motion.div>
-                      {project.live !== '#' && (
-                        <motion.div
-                          whileHover={{ scale: 1.1 }}
-                          whileTap={{ scale: 0.95 }}
-                          onClick={(e) => {
-                            e.preventDefault();
-                            window.open(project.live, '_blank');
-                          }}
-                          className="w-10 h-10 bg-black/70 rounded-full flex items-center justify-center text-white hover:bg-emerald-500 transition-all duration-300"
-                        >
-                          <ExternalLink className="w-5 h-5" />
-                        </motion.div>
-                      )}
                     </div>
                   </div>
                   
@@ -166,6 +164,17 @@ export function ProjectsSection() {
                   </div>
                 </Card>
               </a>
+              {project.live !== '#' && (
+                <a
+                  href={project.live}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`Open live demo: ${project.title}`}
+                  className="mt-3 inline-flex items-center gap-2 text-emerald-300 hover:underline"
+                >
+                  Live demo <ExternalLink className="h-4 w-4" aria-hidden="true" />
+                </a>
+              )}
             </motion.div>
           ))}
         </div>
@@ -201,6 +210,7 @@ export function ProjectsSection() {
                     <ImageWithFallback
                       src={project.image}
                       alt={project.title}
+                      loading="lazy"
                       className="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105"
                     />
                     <div className="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all duration-300"></div>
